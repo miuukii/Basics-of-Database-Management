@@ -1,7 +1,6 @@
-[Мой конспект по git](/notes/GIT.md)
+## Конспекты
 
-[Мой конспект по bash](/notes/bash.md)
-
-[Мой конспект по IDE](/notes/IDE.md)
-
-[Мой конспект по mermaid](/notes/mermaid.md)
+- [git](/notes/GIT.md)
+- [bash](/notes/bash.md)
+- [IDE](/notes/IDE.md)
+- [mermaid](/notes/mermaid.md)

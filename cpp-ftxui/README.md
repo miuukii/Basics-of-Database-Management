@@ -1,0 +1,33 @@
+# C++ FTXUI
+
+## Dockerfile
+```dockerfile
+FROM ubuntu:22.04 AS build
+RUN apt-get update && apt-get install -y build-essential cmake git \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY main.cpp CMakeLists.txt ./
+RUN mkdir build && cd build && cmake .. && make
+
+FROM ubuntu:22.04
+RUN apt-get update && apt-get install -y libstdc++6 \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=build /app/build/ftxui_demo /usr/local/bin/ftxui_demo
+CMD ["ftxui_demo"]
+```
+
+## Сборка
+```bash
+docker build -t ftxui-demo .
+```
+
+## Запуск
+```bash
+docker run -it --rm ftxui-demo
+```
+
+## Результат
+Меню с пунктами «Файл», «Правка», «Вид», «Справка».
+
+## Скриншот
+![Меню](/Dockerfile/images/ftxui.png)

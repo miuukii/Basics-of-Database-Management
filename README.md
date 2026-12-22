@@ -1,6 +1,16 @@
-## Конспекты
+# Dockerfile Labs
 
-- [git](/notes/GIT.md)
-- [bash](/notes/bash.md)
-- [IDE](/notes/IDE.md)
-- [mermaid](/notes/mermaid.md)
+## Navigation
+
+### Laboratory assignments
+
+- [Hello World](./hello-world)
+- [Python App](./my-python-app)
+- [Flask + Python](./simple_flask_app)
+- [C++ Hello](./cpp-docker)
+- [C++ FTXUI](./cpp-ftxui)
+- [.NET App](./MyApp)
+
+### Teacher's repository
+
+- [Teacher repository](https://github.com/rurewa)

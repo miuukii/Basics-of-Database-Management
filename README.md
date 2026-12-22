@@ -12,6 +12,7 @@
 ### Laboratory assignments
 
 - [Dockerfile CLI](./dockerfile-cli.md)
+- [Docker Image CLI](./docker-image-cli.md)
 
 ### Teacher's repository
 

@@ -2,6 +2,13 @@
 
 ## Navigation
 
+### Notes
+
+- [Git Basics](./notes/GIT.md)
+- [Bash CLI](./notes/bash.md)
+- [IDE](./notes/IDE.md)
+- [Mermaid](./notes/mermaid.md)
+
 ### Laboratory assignments
 
 - [Hello World](./hello-world)

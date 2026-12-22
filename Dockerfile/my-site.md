@@ -63,7 +63,7 @@ docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-sit
 
 [Откройте в браузере http://localhost:8081 для проверки](http://localhost:8081)
 
-![Скрин работы приложения в браузере](/Dockerfile/images/Dockersite.png)
+![](/Dockerfile/images/Dockersite.png)
 
 Для изменения содержимого веб-страницы просто отредактируйте локальный `index.html` и обновите веб-страницу в браузере без перезапуска Docker-контейнера.
 

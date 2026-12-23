@@ -225,7 +225,6 @@ apt update && apt install -y fastfetch htop inxi cmatrix hollywood caca-utils mc
 ```shell
 htop
 ```
-![Скрин вывода htop]()
 
 > Выйти из `htop` можно по **Q**
 

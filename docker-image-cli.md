@@ -1,0 +1,25 @@
+# Лабораторные работы Docker Image CLI
+
+(CLI — command line interface, командная строка)
+
+- [Что такое Docker?](#)
+- [DockerHub](#)
+
+## Коллекция готовых Docker-образов из Docker Hub и других источников
+
+1. [Веб-сервер Nginx](#)
+2. [Welcome to Docker](#)
+3. [Apache](#)
+4. [Adminer (альтернатива phpMyAdmin)](#)
+5. [Alt Linux в Docker](#)
+6. [Статический сайт на Apache](#)
+7. [Metasploitable2 docker](#)
+8. [PostgreSQL](#)
+9. [База данных Redis](#)
+10. [Ubuntu для тестирования команд](#)
+11. [Python для запуска скриптов](#)
+12. [Node.js для JavaScript](#)
+13. [MySQL база данных](#)
+14. [MongoDB (NoSQL)](#)
+15. [Portainer](#)
+16. [HTTP-сервер для раздачи файлов](#)

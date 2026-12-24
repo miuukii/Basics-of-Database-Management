@@ -47,8 +47,8 @@ docker run -d \
 ```shell
 curl http://localhost:8082/test.txt
 ```
-![](/Dockerfile/images/HTTP-hello.png)
+![](/Dockerfile/images/HTTP-curl.png)
 
 [Не обязательно: откройте в браузере адрес: localhost:8082](localhost:8082)
 
-![](/Dockerfile/images/HTTP-web.png)
+![](/Dockerfile/images/http-helo.png)

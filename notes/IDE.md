@@ -73,14 +73,13 @@
 ### Ссылки
 
 #### Внутренние ссылки
-[Какая-то страница](/README.md)
+[README](/README.md)
 
 #### Внешние ссылки
-[YouTube](https://www.youtube.com/)
+[GitHub](https://github.com/)
 
 #### Изображения
-![Nenavidia](images/img_1.png)
-![Colgate](images/img.png)
+![](https://cdn-icons-png.flaticon.com/512/616/616430.png)
 
 
 ### Код

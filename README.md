@@ -8,8 +8,10 @@
 - [Bash CLI](./notes/bash.md)
 - [IDE](./notes/IDE.md)
 - [Mermaid](./notes/mermaid.md)
+- [Docker](/notes/Docker.md)
+- [Welcome to docker](/WelcomeToDocker/README.md)
 
-### Laboratory assignments
+### Lab work
 
 - [Dockerfile CLI](./dockerfile-cli.md)
 - [Docker Image CLI](./docker-image-cli.md)

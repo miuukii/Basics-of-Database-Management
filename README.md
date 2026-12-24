@@ -10,9 +10,6 @@
 - [Mermaid](./notes/mermaid.md)
 - [Docker](/notes/Docker.md)
 - [Welcome to docker](/WelcomeToDocker/README.md)
-### Tasks
-
-- [Task Mermaid](/Tasks/Task%20Mermaid)
 
 ### Lab work
 

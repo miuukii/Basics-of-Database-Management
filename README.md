@@ -1,6 +1,4 @@
-# Dockerfile Labs
-
-## Navigation
+# Navigation
 
 ### Notes
 
